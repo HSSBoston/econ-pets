@@ -6,7 +6,7 @@
   <img src="./images/logoimg.jpg" width="650" />
 </p>
 
-## Project Summary
+## Summary
 
 This project studies a family of formal models that describe how households make choices about pet ownership. Based on microeconomic theories of fertility, the proposed models analyze pet ownership as a rational, utility-maximizing choice. Each model considers key parameters in pet ownership choices and defines an economic problem to optimize these parameters with respect to household utility (welfare). The models yield marginal cost-benefit trade-offs to find the utility equilibrium. Comparative statics characterize the relationships among relevant parameters and derive hypotheses about pet ownership patterns over time. Computational experiments illustrate the household utility landscape and clarify how key parameters shape pet ownership choices. This work aids current/prospective pet owners to explore quantitative economic reasoning about pet ownership, with the goal of reducing impulsive acquisition, supporting better-organized care routines, and addressing the on-going trend of pet relinquishment.
 
@@ -26,7 +26,7 @@ This work is intended to aid the current and prospective pet owners to explore q
 
 ## Models
 
-This project has been developing and analyzing multiple economic models.
+This project has been developing and updating multiple economic models.
 
 - Model 1 (August to December 2025)
   - The initial baseline model. Deprecated now.
